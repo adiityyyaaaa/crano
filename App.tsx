@@ -31,7 +31,7 @@ const Footer = () => (
       <div>
         <div className="flex items-center mb-6">
           <img
-            src="/assets/crano-logo.png"
+            src="/assets/crano-logooo.png"
             alt="Crano Logo"
             className="h-14 w-auto brightness-0 invert"
           />
